@@ -1,0 +1,17 @@
+// cadastro aluno 1 perguntar quanto deve cadastrar 2 cadastrar o aluno 3 mostrar todos cadastrados 4 sortear um aluno 
+
+const prompt = require('prompt-sync')()
+let alunos = []
+
+for (let i = 1; i <= 10; i++) {
+let aluno = prompt('Digite o nome do aluno:')
+alunos.push(aluno)
+
+}
+
+console.log('=== ALUNO CADASTRADOS ===:')
+for (let i = 0; i > alunos.length; i++ ) {
+
+}
+let aleatorio = Math.floor(Math.random () * alunos.length)
+console.log(alunos[aleatorio])

@@ -1,0 +1,17 @@
+// atvd 01 nome, preco, descricao
+
+const produtos = [
+{nome: "Celular Motorola", preco: 2500, descricao: "camera zoom"},
+{nome: "Tablet Sansung", preco: 3600, descricao: "Tela de 8,7"},
+{nome: "Xiaomi Redmi", preco: 433, descricao: "tela AMOLED, HyperOS" },
+
+]
+
+let somaPrecos = 0 
+
+for(let i = 0; i < produtos.length; i++){
+let preco = produtos[i].preco
+    somaPrecos += preco
+}
+
+console.log("A soma total dos produtos: R$" +somaPrecos)

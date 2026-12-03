@@ -1,0 +1,16 @@
+// atividade 56
+const prompt = require('prompt-sync')()
+let continuar = true
+let somaTotal = 0
+
+while (continuar) {
+let numero = Number(prompt("Digite um numero:"))
+if (numero ==== 1111) {
+    continuar = false
+}else {
+    somaTotal += numero
+}
+
+}
+
+console.log("A soma total foi de "+somaTotal)
